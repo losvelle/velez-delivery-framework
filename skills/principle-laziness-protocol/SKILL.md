@@ -1,6 +1,6 @@
 ---
 name: principle-laziness-protocol
-description: "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem."
+description: "Look for the smallest complete change when a new wrapper or layer seems unnecessary. Choose ponytail when you want the whole implementation guided by that approach."
 disable-model-invocation: true
 ---
 

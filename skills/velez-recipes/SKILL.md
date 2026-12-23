@@ -1,6 +1,6 @@
 ---
 name: velez-recipes
-description: Show optional companion-skill recipes for each Velez Delivery Framework phase and common situations. Use only when the user invokes /velez-recipes.
+description: "Show ready-to-use prompts for a VDF stage or situation only when you invoke velez-recipes. Choose velez-delivery when you want to carry out the work."
 argument-hint: "[VDF phase or situation]"
 user-invocable: true
 disable-model-invocation: true

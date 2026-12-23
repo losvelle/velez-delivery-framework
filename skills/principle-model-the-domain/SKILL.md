@@ -1,6 +1,6 @@
 ---
 name: principle-model-the-domain
-description: "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files."
+description: "Represent real states and rules directly when code repeats the same conditional checks. Choose principle-boundary-discipline when the uncertainty comes from outside inputs."
 disable-model-invocation: true
 ---
 

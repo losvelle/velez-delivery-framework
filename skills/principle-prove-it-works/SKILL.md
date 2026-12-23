@@ -1,6 +1,6 @@
 ---
 name: principle-prove-it-works
-description: "Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles.'"
+description: "Run the feature or inspect the actual output when asked to show that finished work behaves as claimed. Choose tdd when a failing test should guide a fix from the start."
 disable-model-invocation: true
 ---
 

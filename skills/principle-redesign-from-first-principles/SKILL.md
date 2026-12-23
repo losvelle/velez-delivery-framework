@@ -1,6 +1,6 @@
 ---
 name: principle-redesign-from-first-principles
-description: "Apply when integrating a new requirement into an existing design."
+description: "Rethink the existing design when a new requirement overturns an assumption it was built on. Choose principle-fix-root-causes when the requirement still holds and the code breaks it."
 disable-model-invocation: true
 ---
 

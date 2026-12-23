@@ -1,6 +1,6 @@
 ---
 name: principle-guard-the-context-window
-description: "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads."
+description: "Keep summaries in the main conversation when long files or repeated output crowd out decisions. Choose ketchup when the person following the work needs a progress update."
 disable-model-invocation: true
 ---
 

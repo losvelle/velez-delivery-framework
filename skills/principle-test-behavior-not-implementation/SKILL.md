@@ -1,6 +1,6 @@
 ---
 name: principle-test-behavior-not-implementation
-description: "Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change."
+description: "Assert what a caller can observe when tests break after harmless refactoring. Choose tdd when you want a failing test to drive new behavior."
 disable-model-invocation: true
 ---
 

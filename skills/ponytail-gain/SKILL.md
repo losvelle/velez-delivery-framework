@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: ponytail-gain
-description: >
-  Show ponytail's measured savings (code, cost, speed) from the benchmark.
-  One-shot display. Use for /ponytail-gain, "what does ponytail save",
-  "ponytail impact".
+description: "Show the code, cost, and speed results from Ponytail's published benchmark when you want its reported savings. For your own measurements, choose benchmark-checklist."
 ---
 
 # Ponytail Gain

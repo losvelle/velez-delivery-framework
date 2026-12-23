@@ -1,6 +1,6 @@
 ---
 name: principle-fix-root-causes
-description: "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate."
+description: "Trace a symptom to the first wrong step and repair it there. Choose principle-attack-the-premise when several attempted fixes depend on the same untested assumption."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: grill-me
-description: Interview the user about a plan or design until there is shared understanding. Use when the user asks to be grilled or wants to stress-test a feature before implementation.
+description: "Work through an unsettled plan one decision at a time. Get a recommendation, then answer before moving on. Choose sharpen when you want a better written request."
 argument-hint: "[idea, plan, or feature to stress-test]"
 user-invocable: true
 disable-model-invocation: true

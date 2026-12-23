@@ -1,6 +1,6 @@
 ---
 name: velez-delivery
-description: Velez Delivery Framework (VDF). Guide an idea or feature through discovery, a PRD, vertical issues, bounded test-first implementation, independent review, human acceptance, and explicitly authorized release. Use when the user requests a controlled end-to-end delivery workflow.
+description: "Guide a new build from discovery and requirements through small test-first changes, independent review, human acceptance, and explicitly authorized release. Invoke it for end-to-end delivery. Choose grill-me for a design interview alone."
 argument-hint: "[idea or feature, plus the phase you authorize]"
 user-invocable: true
 disable-model-invocation: true

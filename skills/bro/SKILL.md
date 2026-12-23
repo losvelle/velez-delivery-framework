@@ -1,6 +1,6 @@
 ---
 name: bro
-description: Restate the last message in plain human language, with no jargon.
+description: "Put the last reply into everyday language when its wording is hard to follow. Choose teach when you want a lesson about the subject itself."
 disable-model-invocation: true
 ---
 

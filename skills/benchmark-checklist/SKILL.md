@@ -1,6 +1,6 @@
 ---
 name: benchmark-checklist
-description: "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured."
+description: "Check whether a measured speedup or slowdown is fair and repeatable before reporting it. Choose principle-explain-the-number when the first question is what a single number measures."
 disable-model-invocation: true
 ---
 

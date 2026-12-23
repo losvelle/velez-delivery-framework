@@ -1,6 +1,6 @@
 ---
 name: principle-subtract-before-you-add
-description: "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base."
+description: "Remove unused code and duplicate rules before extending that part of the system. Choose principle-migrate-callers-then-delete-legacy-apis if callers still depend on the old interface."
 disable-model-invocation: true
 ---
 

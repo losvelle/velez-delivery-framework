@@ -1,6 +1,6 @@
 ---
 name: typescript-best-practices
-description: TypeScript best practices. Use when reading or editing any .ts or .tsx file.
+description: "Apply TypeScript guidance when reading or editing a .ts or .tsx file. Choose principle-type-system-discipline for a question about safe types that spans languages."
 paths: ["**/*.ts", "**/*.tsx"]
 disable-model-invocation: true
 ---

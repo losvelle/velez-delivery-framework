@@ -18,74 +18,87 @@ The package includes:
 
 All 49 skills are listed below. Select a skill name to read its instructions, or invoke it with `/skill-name` in a supported host. Start with `/velez-help` for plain-English explanations, `/velez-delivery` for the workflow, or `/velez-recipes` for example prompts. Companion skills are optional, and VDF gates take precedence.
 
+### Quick chooser
+
+| Job | Start here | Switch when the request changes |
+| --- | --- | --- |
+| Planning | Use `sharpen` to turn a vague request into a prompt with a clear outcome. | Use `grill-me` when you need to decide what you want, one question at a time. |
+| Execution | Use `ponytail` for the smallest complete fix to a known problem. | Use `tdd` when a failing local test should guide the fix. |
+| Validation | Use `principle-prove-it-works` to see the real result. | Use `ponytail-review` to check a diff, or `ponytail-audit` to rank risks across the whole project. |
+| Troubleshooting | Use `principle-fix-root-causes` to trace a failure back to where it begins. | Use `principle-attack-the-premise` when two attempted fixes rely on the same assumption and fail the same check. |
+| Explanation | Use `how` to follow a feature from start to finish. | Use `why` for the decision behind it, or `teach` when you want both as a lesson. |
+| Delivery | Use `velez-delivery` for a new build that needs requirements, tested changes, independent review, and your acceptance. | Use `velez-recipes` when you only need a prompt for the current stage. |
+
+VDF coordinates the delivery and its approval gates. Ponytail implements or reviews a bounded change. pstack offers engineering workflows and focused principles. A workflow carries out a job. A principle guides a particular decision or check within it. Pick the one entry that fits the immediate request.
+
 ### Workflow and planning
 
 | Skill | What it does |
 | --- | --- |
-| [velez-delivery](skills/velez-delivery/SKILL.md) | Guide discovery through authorized release, with evidence, review, and human acceptance gates. |
-| [velez-help](skills/velez-help/SKILL.md) | Explain every skill in everyday language and help choose one for a task. |
-| [velez-recipes](skills/velez-recipes/SKILL.md) | Choose phase-specific prompts and situational recipes for the bundled skills. |
-| [grill-me](skills/grill-me/SKILL.md) | Resolve consequential design choices through one focused question at a time. |
-| [in-your-own-words](skills/in-your-own-words/SKILL.md) | Restate the goal and problem to confirm shared understanding. |
-| [sharpen](skills/sharpen/SKILL.md) | Make a task more precise and substantive without expanding its scope. |
-| [figure-it-out](skills/figure-it-out/SKILL.md) | Plan unfamiliar or complex work as bounded experiments with recorded decisions. |
+| [velez-delivery](skills/velez-delivery/SKILL.md) | Guide a new build from discovery and requirements through small test-first changes, independent review, human acceptance, and explicitly authorized release. Invoke it for end-to-end delivery. Choose grill-me for a design interview alone. |
+| [velez-help](skills/velez-help/SKILL.md) | Invoke velez-help to find one bundled skill for a task or compare two in everyday language. Choose velez-recipes for a prompt to use at a particular delivery stage. |
+| [velez-recipes](skills/velez-recipes/SKILL.md) | Show ready-to-use prompts for a VDF stage or situation only when you invoke velez-recipes. Choose velez-delivery when you want to carry out the work. |
+| [grill-me](skills/grill-me/SKILL.md) | Work through an unsettled plan one decision at a time. Get a recommendation, then answer before moving on. Choose sharpen when you want a better written request. |
+| [in-your-own-words](skills/in-your-own-words/SKILL.md) | Restate the goal and the problem when you want to check the assistant understood you before work starts. Choose sharpen when you want a rewritten prompt. |
+| [sharpen](skills/sharpen/SKILL.md) | Rewrite a vague prompt with concrete inputs, a method, and a way to judge success. Keep its scope. Choose in-your-own-words if you only want the assistant to repeat what it understood. |
+| [figure-it-out](skills/figure-it-out/SKILL.md) | Design and run a series of experiments when no existing playbook fits a difficult migration or change. Record what each result settles. Choose velez-delivery for a build that needs requirements, acceptance, and release decisions. |
 
 ### Code, tests, and review
 
 | Skill | What it does |
 | --- | --- |
-| [ponytail](skills/ponytail/SKILL.md) | Make the smallest complete change and report skipped work and remaining risks. |
-| [ponytail-review](skills/ponytail-review/SKILL.md) | Review a specific change for correctness, security, tests, and unnecessary complexity. |
-| [ponytail-audit](skills/ponytail-audit/SKILL.md) | Audit a codebase and rank concrete bugs, risks, and maintenance problems. |
-| [ponytail-debt](skills/ponytail-debt/SKILL.md) | List declared shortcuts and the conditions that call for replacing them. |
-| [ponytail-gain](skills/ponytail-gain/SKILL.md) | Show upstream benchmark results; these are not measurements of your project. |
-| [ponytail-help](skills/ponytail-help/SKILL.md) | Explain Ponytail commands and levels; full-plugin features are outside this bundle. |
-| [tdd](skills/tdd/SKILL.md) | Develop behavior through an observed failing test, a minimal implementation, and passing checks. |
-| [blast-radius](skills/blast-radius/SKILL.md) | Check what a change could break beyond its diff and verify key safety assumptions. |
-| [benchmark-checklist](skills/benchmark-checklist/SKILL.md) | Check whether a performance measurement is relevant, repeatable, and measuring the intended work. |
-| [correct](skills/correct/SKILL.md) | Prevent recurring mistakes through architecture, types, lint rules, or tests. |
-| [typescript-best-practices](skills/typescript-best-practices/SKILL.md) | Apply TypeScript guidance to types, interfaces, and implementation choices. |
+| [ponytail](skills/ponytail/SKILL.md) | Make the smallest change that fully solves a coding task. Choose it for a localized bug fix or a feature that can reuse existing code. Choose ponytail-review to inspect a change already made. |
+| [ponytail-review](skills/ponytail-review/SKILL.md) | Review one change and its callers for bugs, unsafe behavior, missing tests, or unnecessary code. Choose ponytail-audit when you want the whole repository examined. |
+| [ponytail-audit](skills/ponytail-audit/SKILL.md) | Inspect the whole repository and rank concrete bugs, risks, and unnecessary code in a read-only report. Choose ponytail-review when the target is a diff, branch, or pull request. |
+| [ponytail-debt](skills/ponytail-debt/SKILL.md) | List recorded shortcut comments and the conditions for replacing each shortcut. Choose ponytail-audit when you want the repo checked for problems nobody has recorded. |
+| [ponytail-gain](skills/ponytail-gain/SKILL.md) | Show the code, cost, and speed results from Ponytail's published benchmark when you want its reported savings. For your own measurements, choose benchmark-checklist. |
+| [ponytail-help](skills/ponytail-help/SKILL.md) | Explain Ponytail's commands and levels when you need help choosing one. The VDF bundle includes six skill folders. Choose velez-help to compare them with other bundled skills. |
+| [tdd](skills/tdd/SKILL.md) | Start with a failing test when you request test-first work or a bug has a cheap local regression check. Make it pass and rerun it. Choose principle-prove-it-works when a realistic test needs costly setup. |
+| [blast-radius](skills/blast-radius/SKILL.md) | Trace what a proposed change could break in callers, stored data, or other features. Run the check its safety depends on. Choose ponytail-review for a general review of the change. |
+| [benchmark-checklist](skills/benchmark-checklist/SKILL.md) | Check whether a measured speedup or slowdown is fair and repeatable before reporting it. Choose principle-explain-the-number when the first question is what a single number measures. |
+| [correct](skills/correct/SKILL.md) | Turn repeated repo mistakes into rules the code or tools enforce. Check the rule against a past mistake. Choose principle-encode-lessons-in-structure for one recurring instruction. |
+| [typescript-best-practices](skills/typescript-best-practices/SKILL.md) | Apply TypeScript guidance when reading or editing a .ts or .tsx file. Choose principle-type-system-discipline for a question about safe types that spans languages. |
 
 ### Explanation and communication
 
 | Skill | What it does |
 | --- | --- |
-| [how](skills/how/SKILL.md) | Explain architecture, runtime behavior, and where responsibilities belong in the code. |
-| [why](skills/why/SKILL.md) | Explain decisions and tradeoffs using evidence, with uncertainty kept explicit. |
-| [teach](skills/teach/SKILL.md) | Combine how and why into a plain explanation at the reader's pace. |
-| [bro](skills/bro/SKILL.md) | Restate the last message in plain language. |
-| [technical-writing](skills/technical-writing/SKILL.md) | Write clear instructions, references, explanations, and technical documents. |
-| [unslop](skills/unslop/SKILL.md) | Remove filler and stock AI phrasing while preserving meaning. |
-| [ketchup](skills/ketchup/SKILL.md) | Summarize progress since the last user message and identify waiting decisions. |
-| [ketchup-video](skills/ketchup-video/SKILL.md) | Produce a short subtitled progress video when approved rendering tools are available. |
+| [how](skills/how/SKILL.md) | Trace how a feature works and show which part of the code owns each step. Choose why when you want evidence for the decision that put it there. |
+| [why](skills/why/SKILL.md) | Read the history of a change when you need the reason for a decision. Cite what the authors recorded and label any inference. Choose how for the path the running code takes. |
+| [teach](skills/teach/SKILL.md) | Explain how something works and why it was built that way when you want a lesson at your pace. Choose how for a focused walkthrough of the code path. |
+| [bro](skills/bro/SKILL.md) | Put the last reply into everyday language when its wording is hard to follow. Choose teach when you want a lesson about the subject itself. |
+| [technical-writing](skills/technical-writing/SKILL.md) | Write or restructure instructions, references, or technical explanations when readers need a document they can use. Choose unslop for a wording pass on an existing draft. |
+| [unslop](skills/unslop/SKILL.md) | Edit a draft to remove filler and stock AI phrasing while keeping its meaning. Choose technical-writing when the document needs a new structure or instructions. |
+| [ketchup](skills/ketchup/SKILL.md) | Summarize what changed in this chat since your last message and what needs your decision. Choose ketchup-video when you want a short subtitled progress video. |
+| [ketchup-video](skills/ketchup-video/SKILL.md) | Turn work since your last message into a short subtitled progress video and list decisions awaiting you. Choose ketchup for a written update. |
 
 ### Engineering principles
 
 | Skill | What it does |
 | --- | --- |
-| [principle-attack-the-premise](skills/principle-attack-the-premise/SKILL.md) | Test a shared assumption when repeated fixes fail the same check. |
-| [principle-boundary-discipline](skills/principle-boundary-discipline/SKILL.md) | Validate external inputs at system boundaries and keep internal logic clear. |
-| [principle-build-the-lever](skills/principle-build-the-lever/SKILL.md) | Build a reusable tool or check that performs or verifies the work. |
-| [principle-encode-lessons-in-structure](skills/principle-encode-lessons-in-structure/SKILL.md) | Turn recurring instructions into enforced rules or checks. |
-| [principle-exhaust-the-design-space](skills/principle-exhaust-the-design-space/SKILL.md) | Compare competing prototypes before choosing an unfamiliar design. |
-| [principle-experience-first](skills/principle-experience-first/SKILL.md) | Prioritize a polished user experience when choosing scope and implementation. |
-| [principle-explain-the-number](skills/principle-explain-the-number/SKILL.md) | Establish what a measurement actually measures before trusting it. |
-| [principle-fix-root-causes](skills/principle-fix-root-causes/SKILL.md) | Trace a symptom to its first cause and repair that cause. |
-| [principle-foundational-thinking](skills/principle-foundational-thinking/SKILL.md) | Choose core types, data structures, and ownership before writing logic. |
-| [principle-guard-the-context-window](skills/principle-guard-the-context-window/SKILL.md) | Keep large outputs and repeated reads from overwhelming the working context. |
-| [principle-laziness-protocol](skills/principle-laziness-protocol/SKILL.md) | Prefer deletion and the smallest complete change over extra abstractions. |
-| [principle-make-operations-idempotent](skills/principle-make-operations-idempotent/SKILL.md) | Make retries and restarts converge to the same intended state. |
-| [principle-migrate-callers-then-delete-legacy-apis](skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | Move callers to a replacement API and remove the old API in the same change. |
-| [principle-minimize-reader-load](skills/principle-minimize-reader-load/SKILL.md) | Reduce indirection and hidden state so code is easier to follow. |
-| [principle-model-the-domain](skills/principle-model-the-domain/SKILL.md) | Represent states and domain rules explicitly instead of repeating conditional logic. |
-| [principle-outcome-oriented-execution](skills/principle-outcome-oriented-execution/SKILL.md) | Move rewrites toward the target design without unnecessary temporary compatibility work. |
-| [principle-prove-it-works](skills/principle-prove-it-works/SKILL.md) | Verify the actual behavior or artifact before claiming completion. |
-| [principle-redesign-from-first-principles](skills/principle-redesign-from-first-principles/SKILL.md) | Reconsider the design when a new requirement changes its underlying assumptions. |
-| [principle-separate-before-serializing-shared-state](skills/principle-separate-before-serializing-shared-state/SKILL.md) | Give concurrent actors separate state before adding synchronization. |
-| [principle-sequence-verifiable-units](skills/principle-sequence-verifiable-units/SKILL.md) | Break work into ordered units and verify each before proceeding. |
-| [principle-subtract-before-you-add](skills/principle-subtract-before-you-add/SKILL.md) | Remove dead code and redundant structure before adding a replacement. |
-| [principle-test-behavior-not-implementation](skills/principle-test-behavior-not-implementation/SKILL.md) | Test observable behavior so internal refactoring does not break valid tests. |
-| [principle-type-system-discipline](skills/principle-type-system-discipline/SKILL.md) | Use types and boundary parsing to prevent invalid states and handle variants explicitly. |
+| [principle-attack-the-premise](skills/principle-attack-the-premise/SKILL.md) | Test the shared assumption when two fixes fail the same check. Choose principle-fix-root-causes when you still need to trace where the failure starts. |
+| [principle-boundary-discipline](skills/principle-boundary-discipline/SKILL.md) | Check data where it enters the system when repeated guards clutter the code. Choose principle-type-system-discipline when invalid values can already be built inside the program. |
+| [principle-build-the-lever](skills/principle-build-the-lever/SKILL.md) | Build a tool another person can rerun when a change or check would otherwise take repeated manual work. Choose principle-prove-it-works for a one-time check of the result. |
+| [principle-encode-lessons-in-structure](skills/principle-encode-lessons-in-structure/SKILL.md) | Turn a repeated instruction into a check when someone has to give the same correction twice. Choose correct for a repo-wide pass over recurring mistakes. |
+| [principle-exhaust-the-design-space](skills/principle-exhaust-the-design-space/SKILL.md) | Try two or three competing designs when a new interaction or architecture has no precedent. Choose principle-experience-first when the decision is which user experience to prioritize. |
+| [principle-experience-first](skills/principle-experience-first/SKILL.md) | Use the user's experience to choose scope when polish competes with another feature. Choose principle-exhaust-the-design-space when you need prototypes to compare the options. |
+| [principle-explain-the-number](skills/principle-explain-the-number/SKILL.md) | Find what limits a measurement and what it actually counts before trusting it. Choose benchmark-checklist when you need to review the whole performance experiment. |
+| [principle-fix-root-causes](skills/principle-fix-root-causes/SKILL.md) | Trace a symptom to the first wrong step and repair it there. Choose principle-attack-the-premise when several attempted fixes depend on the same untested assumption. |
+| [principle-foundational-thinking](skills/principle-foundational-thinking/SKILL.md) | Settle the core data structures and who owns them before building logic around them. Choose principle-model-the-domain when existing branches repeat the same business rule. |
+| [principle-guard-the-context-window](skills/principle-guard-the-context-window/SKILL.md) | Keep summaries in the main conversation when long files or repeated output crowd out decisions. Choose ketchup when the person following the work needs a progress update. |
+| [principle-laziness-protocol](skills/principle-laziness-protocol/SKILL.md) | Look for the smallest complete change when a new wrapper or layer seems unnecessary. Choose ponytail when you want the whole implementation guided by that approach. |
+| [principle-make-operations-idempotent](skills/principle-make-operations-idempotent/SKILL.md) | Make an operation reach the intended result even after a crash or retry. Choose principle-separate-before-serializing-shared-state when multiple workers overwrite each other's work. |
+| [principle-migrate-callers-then-delete-legacy-apis](skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | Move every internal caller when replacing an interface, then remove the old entry point in the same change. Choose principle-subtract-before-you-add when the old code is already unused. |
+| [principle-minimize-reader-load](skills/principle-minimize-reader-load/SKILL.md) | Reduce hidden state and unnecessary layers when someone has to jump between files to follow the code. Choose principle-model-the-domain when unclear business states cause the confusion. |
+| [principle-model-the-domain](skills/principle-model-the-domain/SKILL.md) | Represent real states and rules directly when code repeats the same conditional checks. Choose principle-boundary-discipline when the uncertainty comes from outside inputs. |
+| [principle-outcome-oriented-execution](skills/principle-outcome-oriented-execution/SKILL.md) | Work toward the agreed final design when a phased rewrite invites temporary compatibility code. Choose principle-sequence-verifiable-units when you need to order the steps. |
+| [principle-prove-it-works](skills/principle-prove-it-works/SKILL.md) | Run the feature or inspect the actual output when asked to show that finished work behaves as claimed. Choose tdd when a failing test should guide a fix from the start. |
+| [principle-redesign-from-first-principles](skills/principle-redesign-from-first-principles/SKILL.md) | Rethink the existing design when a new requirement overturns an assumption it was built on. Choose principle-fix-root-causes when the requirement still holds and the code breaks it. |
+| [principle-separate-before-serializing-shared-state](skills/principle-separate-before-serializing-shared-state/SKILL.md) | Give concurrent workers separate writable state when they overwrite the same file or record. Choose principle-make-operations-idempotent when one worker repeating a step causes the damage. |
+| [principle-sequence-verifiable-units](skills/principle-sequence-verifiable-units/SKILL.md) | Order a migration or series of changes so each step has its own observable check. Choose figure-it-out when the method itself still needs investigation. |
+| [principle-subtract-before-you-add](skills/principle-subtract-before-you-add/SKILL.md) | Remove unused code and duplicate rules before extending that part of the system. Choose principle-migrate-callers-then-delete-legacy-apis if callers still depend on the old interface. |
+| [principle-test-behavior-not-implementation](skills/principle-test-behavior-not-implementation/SKILL.md) | Assert what a caller can observe when tests break after harmless refactoring. Choose tdd when you want a failing test to drive new behavior. |
+| [principle-type-system-discipline](skills/principle-type-system-discipline/SKILL.md) | Use types to rule out invalid values when designing a signature or handling several possible cases. Choose principle-boundary-discipline for checks on data entering the system. |
 
 Some companions reference upstream tools or workflows outside this bundle. See the [recipe exclusions](skills/velez-recipes/SKILL.md#not-included) before using them.
 

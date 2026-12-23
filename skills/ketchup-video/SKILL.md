@@ -1,6 +1,6 @@
 ---
 name: ketchup-video
-description: "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video."
+description: "Turn work since your last message into a short subtitled progress video and list decisions awaiting you. Choose ketchup for a written update."
 disable-model-invocation: true
 ---
 

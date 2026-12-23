@@ -1,6 +1,6 @@
 ---
 name: principle-foundational-thinking
-description: "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share. Get the data structures right so downstream code becomes obvious."
+description: "Settle the core data structures and who owns them before building logic around them. Choose principle-model-the-domain when existing branches repeat the same business rule."
 disable-model-invocation: true
 ---
 

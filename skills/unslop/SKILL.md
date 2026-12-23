@@ -1,6 +1,6 @@
 ---
 name: unslop
-description: Cut AI tells from any writing.
+description: "Edit a draft to remove filler and stock AI phrasing while keeping its meaning. Choose technical-writing when the document needs a new structure or instructions."
 disable-model-invocation: true
 ---
 

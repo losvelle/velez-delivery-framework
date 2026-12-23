@@ -1,9 +1,7 @@
 ---
 disable-model-invocation: true
 name: ponytail-help
-description: >
-  Quick reference for ponytail levels, skills and commands. One-shot display.
-  Use for /ponytail-help, "ponytail help", "how do I use ponytail".
+description: "Explain Ponytail's commands and levels when you need help choosing one. The VDF bundle includes six skill folders. Choose velez-help to compare them with other bundled skills."
 ---
 
 # Ponytail Help

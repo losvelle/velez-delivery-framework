@@ -1,6 +1,6 @@
 ---
 name: sharpen
-description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
+description: "Rewrite a vague prompt with concrete inputs, a method, and a way to judge success. Keep its scope. Choose in-your-own-words if you only want the assistant to repeat what it understood."
 disable-model-invocation: true
 ---
 

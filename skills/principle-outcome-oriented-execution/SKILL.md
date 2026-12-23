@@ -1,6 +1,6 @@
 ---
 name: principle-outcome-oriented-execution
-description: "Apply during planned rewrites and migrations with explicit phase boundaries. Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code."
+description: "Work toward the agreed final design when a phased rewrite invites temporary compatibility code. Choose principle-sequence-verifiable-units when you need to order the steps."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: how
-description: "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation."
+description: "Trace how a feature works and show which part of the code owns each step. Choose why when you want evidence for the decision that put it there."
 disable-model-invocation: true
 ---
 

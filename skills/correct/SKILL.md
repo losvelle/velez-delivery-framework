@@ -1,6 +1,6 @@
 ---
 name: correct
-description: "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct."
+description: "Turn repeated repo mistakes into rules the code or tools enforce. Check the rule against a past mistake. Choose principle-encode-lessons-in-structure for one recurring instruction."
 disable-model-invocation: true
 ---
 

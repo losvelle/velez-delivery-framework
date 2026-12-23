@@ -1,6 +1,6 @@
 ---
 name: principle-boundary-discipline
-description: "Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions."
+description: "Check data where it enters the system when repeated guards clutter the code. Choose principle-type-system-discipline when invalid values can already be built inside the program."
 disable-model-invocation: true
 ---
 
