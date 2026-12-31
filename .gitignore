@@ -1,0 +1,27 @@
+# Local delivery records and workspace tools
+/adaptive/DELIVERY.md
+/.sf/
+.DS_Store
+.env
+.env.*
+
+# Adaptive data belongs outside the checkout, including SQLite sidecars.
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.jsonl
+*.log
+/runs/
+/adaptive/runs/
+/adaptive/cohorts/
+/adaptive/label-lab/
+/adaptive/receipts/
+/adaptive/traces/
+
+# Python working files
+__pycache__/
+*.py[cod]
+.venv/

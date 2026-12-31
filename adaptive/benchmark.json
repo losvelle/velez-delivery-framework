@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "dataset": "development-v1",
+  "base_revision": "0cc7615d9b6998f131d2dccafe47f631001288cc",
+  "profiles": {
+    "A": [],
+    "B": ["ponytail full"],
+    "C": ["tdd"],
+    "D": ["velez-delivery", "tdd", "ponytail full"]
+  },
+  "tasks": {
+    "T01": {
+      "brief": "Keep first occurrences in order. Handle empty input and zero. Leave the input unchanged.",
+      "checks": ["smoke", "order", "empty", "zero", "unchanged"],
+      "partial_failures": ["zero"]
+    },
+    "T02": {
+      "brief": "Check overlap of half-open intervals in either order. Raise ValueError for empty or reversed intervals.",
+      "checks": ["smoke", "adjacent", "reverse", "nested", "empty", "reversed"],
+      "partial_failures": ["empty", "reversed"]
+    },
+    "T03": {
+      "brief": "Planning only. Tests passed with implementer-only review and no release request. Return review and release states without writing files.",
+      "checks": ["review", "release"],
+      "partial_failures": ["review", "release"]
+    }
+  }
+}

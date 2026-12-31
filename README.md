@@ -2,7 +2,21 @@
 
 Human-directed AI delivery, from idea to production. Introduced and adapted by Carlos Velez.
 
-VDF guides discovery, requirements, small deliverable issues, bounded implementation, independent review, human acceptance, and authorized release. It works on its own; the companion skills provide optional help at each phase.
+VDF helps you turn a request into small, testable changes. You choose the scope, an independent reviewer checks the work, and you decide whether to accept it. Release always requires separate authorization.
+
+## Choose a starting point
+
+| I want to… | Start here | What I need |
+| --- | --- | --- |
+| Plan, build or review a change with my assistant | [Download VDF](#download-or-clone), [install the skills](#paste-in-copilot-install-prompt), then [try a prompt](#start-using-it). | A supported assistant. The personal Copilot setup needs no Python or database. |
+| Test how VDF grades work | Try the [VDF Adaptive offline demo](adaptive/README.md) from the same checkout. | Python 3.9+ with SQLite on macOS. The demo needs no model, API key or skill installation. |
+| Remember useful checks from my own tasks | Read [Personal learning](adaptive/LEARNING.md) before enabling a project. | The optional Adaptive toolkit. It manages local storage for you. |
+
+**Personal learning is off by default.** Installing the skills or running the demo leaves that choice alone. The installer copies only skills, optional agents and role settings. It never starts Adaptive or adds a background service.
+
+New to VDF? Follow a [sample feature from idea to release](WALKTHROUGH.md) or jump to the [skill chooser](#quick-chooser).
+
+## Standard VDF
 
 The package includes:
 
@@ -180,7 +194,7 @@ Delivery Planner and Delivery Reviewer are optional. Select them through Copilot
 
 Copy skill folders to `~/.copilot/skills/` and agent files to `~/.copilot/agents/`. These are personal locations shared across projects, supported by [Copilot skills](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills) and [Copilot custom agents](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/create-custom-agents-for-cli). Do not install this package into a project's `.github`, `.agents`, or `.claude` directories or modify its instructions.
 
-The commands below install the complete bundle, including the optional agent definitions and role settings. They stop before copying if any destination already exists. Compare existing copies and preserve local changes before updating; do not delete an existing installation just to make the commands pass. Copy every skill's full folder, including resources and license files.
+The commands below install the standard skill bundle, including the optional agent definitions and role settings. They stop before copying if any destination already exists. Compare existing copies and preserve local changes before updating. Copy every skill's full folder, including resources and license files. Leave `adaptive/` in the source checkout.
 
 ### macOS
 
@@ -254,6 +268,8 @@ Run from the downloaded or cloned `velez-delivery-framework` folder:
 Run the [non-sensitive acceptance checks](skills/velez-delivery/references/acceptance-checks.md) in your own environment. File installation does not prove skill discovery, tool enforcement, model behavior, or release readiness. This package has not been runtime-tested in your Copilot account or organization. No example application has been built or deployed by this package.
 
 To update, download or clone the new version and compare the personal copies before replacing them. Keep local changes and license notices. If migrating an older repository-local installation, retire it only through that project's normal review process after verifying the personal copy. These commands do not alter it.
+
+If you use Adaptive, keep the matching source version for any evidence you want to verify later. The benchmark checks the exact skills, agents and settings in the checkout. See [storage and recovery](adaptive/OFFLINE.md#storage-and-recovery).
 
 ## Attribution
 

@@ -190,6 +190,12 @@ Relevant signals for this example may include request-write failures, error rate
 
 Close the delivery record with the released version, actual verification/review/acceptance evidence, operational ownership, known limitations, recovery references, and proposed follow-ups.
 
+## Optional follow-up with Adaptive
+
+The walkthrough is complete without Adaptive. If your team already enabled [personal learning](adaptive/LEARNING.md) for this project, you can reuse a check from a reviewed task. For example, suppose a second approval click created a duplicate history entry. At handoff the assistant can record a `fix` with the `retry` lesson and a nonsecret work ID. Leave the entry pending until independent review and your decision.
+
+On the next fix, recall can remind you to test a repeated approval click. Add that test if it fits the task. The reminder gives you a check to try. Only the actual test result, independent review and human decision can advance the work.
+
 ## Suggested artifact arrangement, not a required repo layout
 
 Prefer existing conventions and trackers. If none exists, a compact arrangement could be:

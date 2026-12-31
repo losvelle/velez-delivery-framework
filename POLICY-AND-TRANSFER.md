@@ -28,6 +28,14 @@ Do not transfer assistant home directories, `.env` files, tokens, sessions, memo
 
 If a download, transfer route, extension, or feature is blocked, use the normal intake process. Do not evade the restriction. A manual-prompt alternative is appropriate only when that route and use are permitted too.
 
+## Optional Adaptive data
+
+The standard personal installation skips `adaptive/`. For offline evaluation, keep a trusted copy of the complete source package so the evaluator can check the versions of skills, agents and settings. The [offline demo](adaptive/README.md) uses invented examples. Host probes have separate requirements, and the live planning pilot needs explicit authorization and a budget.
+
+[Personal learning](adaptive/LEARNING.md) starts off for each project. Enable it only where local retention is permitted. Keep work IDs nonsecret and omit private labels, prompts, code, logs and credentials. A reminder supplied to an assistant becomes part of its context. Use project-only recall unless you have permission to reuse a fixed reminder elsewhere. Choose isolated storage before the first record if required.
+
+For distribution, review the exact file list. Keep local delivery records, databases and their sidecars, private cases, receipts, transcripts and test outputs out of the package. Use a reviewed source snapshot. A zip of a working directory can include files that Git ignores.
+
 ## Optional approval request
 
 Use this only if your existing company process requires approval to install the package. Do not send it as a prerequisite for every task.
